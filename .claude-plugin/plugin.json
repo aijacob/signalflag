@@ -8,6 +8,6 @@
   },
   "homepage": "https://github.com/aijacob/signalflag",
   "repository": "https://github.com/aijacob/signalflag",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["meta-pixel", "ga4", "gtm", "tracking", "consent", "utm", "marketing"]
 }

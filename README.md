@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/aijacob/signalflag/actions/workflows/ci.yml"><img src="https://github.com/aijacob/signalflag/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://www.npmjs.com/package/signalflag"><img src="https://img.shields.io/npm/v/signalflag.svg" alt="npm"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue.svg" alt="Apache 2.0 license"></a>
 </p>
 
 signalflag loads your pages in Chromium, records every tracking call, and tells you what is missing, what fires twice, what ignores the consent banner, which redirects drop your click IDs, and which events go out without value, currency or event_id. It covers Meta Pixel, GA4, Google Tag Manager, Google Ads, TikTok, LinkedIn, Snap, X, Microsoft Clarity, Hotjar and Yandex Metrika in one report.
@@ -290,6 +290,12 @@ The core is ESM JavaScript with JSDoc types, no build step. Tests use `node:test
 
 ## License
 
-MIT. Copyright (c) 2026 Athul Iyju Jacob. See [LICENSE](LICENSE).
+Apache 2.0. Copyright (c) 2026 Athul Iyju Jacob. See [LICENSE](LICENSE).
+
+**Using signalflag in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/signalflag/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with signalflag](https://img.shields.io/badge/made_with-signalflag-blue)](https://github.com/aijacob/signalflag)
+```
 
 Author: Athul Iyju Jacob <aijacob@oldport.ae>
