@@ -49,7 +49,7 @@ if (plugin.version !== pkg.version) problems.push('plugin.json: version differs 
 if (market.plugins[0].version !== pkg.version) problems.push('marketplace.json: version differs from package.json');
 if (`${plugin.author.name} <${plugin.author.email}>` !== AUTHOR) problems.push('plugin.json: author');
 if (!read('action.yml').includes(`author: ${AUTHOR}`)) problems.push('action.yml: author');
-if (!read('LICENSE').includes('Copyright (c) 2026 Athul Iyju Jacob')) problems.push('LICENSE: copyright line');
+if (!read('NOTICE').includes('Copyright 2026 Athul Iyju Jacob')) problems.push('NOTICE: copyright line');
 for (const cmd of ['signalflag', 'signalflag-diff']) {
   if (!read(`commands/${cmd}.md`).startsWith('---\ndescription:')) problems.push(`commands/${cmd}.md: frontmatter`);
 }
